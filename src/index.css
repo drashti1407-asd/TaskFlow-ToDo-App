@@ -1,0 +1,109 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Dusty Rose & Cherry Palette */
+  --color-primary: #CB7087;
+  --color-secondary: #EDBECA;
+  --color-pink-light: #FFD6DC;
+  --color-cream: #FFF1E4;
+
+  /* Additional UI colors */
+  --color-background: #FFF8F5;
+  --color-white: #FFFFFF;
+  --color-text: #3D2930;
+  --color-text-light: #8B737B;
+  --color-border: #F2E3E5;
+
+  /* Status colors */
+  --color-success: #84A282;
+  --color-warning: #E9A23B;
+  --color-danger: #D9534F;
+
+  /* Rounded corners */
+  --radius-small: 8px;
+  --radius-medium: 14px;
+  --radius-large: 20px;
+  --radius-card: 18px;
+
+  /* Shadows */
+  --shadow-card: 0 4px 18px rgba(80, 40, 50, 0.05);
+  --shadow-hover: 0 8px 24px rgba(80, 40, 50, 0.10);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Common card style */
+.card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+/* Common primary button */
+.btn-primary {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  padding: 10px 18px;
+  border-radius: var(--radius-medium);
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: #B95F76;
+  transform: translateY(-1px);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--color-secondary);
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: transparent;
+}
